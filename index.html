@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e21b2d">
+  <meta name="description" content="Giao diện danh mục máy in lấy cảm hứng từ Thành Nhân TNC.">
+  <title>Máy in chính hãng | TNC Printer Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <div class="top-strip"><div class="container top-strip-inner"><span>📍 174–180 Bùi Thị Xuân, TP. Hồ Chí Minh</span><div><a href="#support">Hỗ trợ khách hàng</a><a href="#stores">Hệ thống cửa hàng</a><a href="#news">Tin công nghệ</a></div></div></div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand-logo" href="./" aria-label="TNC Printer Store"><span class="logo-mark">TNC</span><span class="logo-caption">TECHNOLOGY<br><b>STORE</b></span></a>
+      <button class="category-trigger" id="categoryToggle" aria-expanded="false">☰ <span>Danh mục</span></button>
+      <form class="search-box" id="searchForm"><input id="searchInput" type="search" placeholder="Bạn cần tìm máy in, mực in..." aria-label="Tìm sản phẩm"><button type="submit" aria-label="Tìm kiếm">⌕</button></form>
+      <a class="header-action" href="#support"><span>♧</span><small>Tư vấn<br><b>mua hàng</b></small></a>
+      <a class="header-action account" href="#account"><span>♙</span><small>Tài khoản<br><b>của tôi</b></small></a>
+      <button class="header-action cart-button" id="cartButton"><span>🛒<i id="cartCount">0</i></span><small>Giỏ hàng</small></button>
+    </div>
+    <nav class="main-nav"><div class="container nav-inner"><a href="#laptop">Laptop</a><a href="#pc">PC - Máy trạm - Server</a><a href="#components">Linh kiện máy tính</a><a href="#screens">Màn hình</a><a class="active" href="./">Thiết bị văn phòng</a><a href="#network">Thiết bị mạng</a><a href="#accessories">Phụ kiện</a><a href="#news">Tin tức</a></div></nav>
+    <div class="category-menu" id="categoryMenu"><div class="container category-menu-inner"><b>Thiết bị văn phòng</b><a href="#catalog">Máy in</a><a href="#catalog">Máy scan</a><a href="#catalog">UPS</a><a href="#catalog">Mực in</a><a href="#catalog">Máy chiếu</a><a href="#catalog">Máy in bill</a></div></div>
+  </header>
+
+  <main class="container page-content">
+    <div class="breadcrumb"><a href="./">Trang chủ</a><span>›</span><a href="#office">Thiết bị văn phòng</a><span>›</span><b>Máy in</b></div>
+    <section class="category-hero">
+      <div><p class="eyebrow">THIẾT BỊ VĂN PHÒNG</p><h1>Máy in chính hãng</h1><p>Đa dạng máy in laser, máy in phun màu và máy in đa chức năng cho gia đình, văn phòng và doanh nghiệp.</p><div class="hero-tags"><span>✓ Chính hãng</span><span>✓ Bảo hành đầy đủ</span><span>✓ Giao hàng toàn quốc</span></div></div>
+      <div class="hero-visual"><div class="hero-circle"></div><div class="printer-illustration"><div class="printer-top"></div><div class="printer-slot"></div><div class="printer-body"><span></span><i></i></div><div class="paper-sheet"></div></div><div class="hero-sticker">PRINT<br><b>SMART</b></div></div>
+    </section>
+
+    <div class="brand-strip"><div class="brand-strip-title">Thương hiệu máy in</div><button class="brand-chip selected" data-brand="all">Tất cả</button><button class="brand-chip" data-brand="Canon">CANON</button><button class="brand-chip" data-brand="HP">hp</button><button class="brand-chip" data-brand="Brother">brother</button><button class="brand-chip" data-brand="Epson">EPSON</button><button class="brand-chip" data-brand="Pantum">PANTUM</button></div>
+
+    <div class="catalog-heading" id="catalog"><div><h2>Danh sách máy in</h2><p>Khám phá các dòng máy in phù hợp với nhu cầu của bạn</p></div><div class="sort-control"><label for="sortSelect">Sắp xếp theo:</label><select id="sortSelect"><option value="featured">Nổi bật</option><option value="low">Giá tăng dần</option><option value="high">Giá giảm dần</option><option value="name">Tên A–Z</option></select></div></div>
+
+    <div class="catalog-layout">
+      <aside class="filter-panel">
+        <div class="filter-title"><h3>Bộ lọc tìm kiếm</h3><button id="clearFilters">Xóa tất cả</button></div>
+        <section class="filter-group"><h4>Thương hiệu</h4><label><input type="checkbox" name="brand" value="Canon"> Canon <span>(12)</span></label><label><input type="checkbox" name="brand" value="HP"> HP <span>(18)</span></label><label><input type="checkbox" name="brand" value="Brother"> Brother <span>(9)</span></label><label><input type="checkbox" name="brand" value="Epson"> Epson <span>(11)</span></label><label><input type="checkbox" name="brand" value="Pantum"> Pantum <span>(5)</span></label></section>
+        <section class="filter-group"><h4>Khoảng giá</h4><label><input type="radio" name="price" value="all" checked> Tất cả mức giá</label><label><input type="radio" name="price" value="under3"> Dưới 3 triệu</label><label><input type="radio" name="price" value="3to5"> 3 – 5 triệu</label><label><input type="radio" name="price" value="5to8"> 5 – 8 triệu</label><label><input type="radio" name="price" value="over8"> Trên 8 triệu</label></section>
+        <section class="filter-group"><h4>Tính năng đặc biệt</h4><label><input type="checkbox" name="feature" value="wifi"> Có WIFI</label><label><input type="checkbox" name="feature" value="duplex"> In 2 mặt</label><label><input type="checkbox" name="feature" value="multifunction"> In / Scan / Copy</label></section>
+        <section class="filter-group"><h4>Khổ giấy hỗ trợ</h4><label><input type="checkbox" name="paper" value="A3"> A3</label><label><input type="checkbox" name="paper" value="A4"> A4</label><label><input type="checkbox" name="paper" value="A5"> A5</label></section>
+        <section class="filter-group"><h4>Nhu cầu sử dụng</h4><label><input type="checkbox" name="use" value="home"> Gia đình</label><label><input type="checkbox" name="use" value="office"> Văn phòng</label><label><input type="checkbox" name="use" value="business"> Doanh nghiệp</label></section>
+        <section class="filter-group"><h4>Loại máy in</h4><label><input type="checkbox" name="type" value="laser"> Máy in laser</label><label><input type="checkbox" name="type" value="ink"> Máy in phun</label></section>
+      </aside>
+
+      <section class="products-area">
+        <div class="active-filters"><span id="resultCount">Đang hiển thị sản phẩm</span><div id="activeTags"></div></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>Không tìm thấy sản phẩm</h3><p>Hãy thử thay đổi bộ lọc hoặc từ khóa tìm kiếm.</p><button class="primary-button" id="resetEmpty">Xóa bộ lọc</button></div>
+        <button class="load-more" id="loadMore">Xem thêm sản phẩm <span>⌄</span></button>
+      </section>
+    </div>
+
+    <section class="trust-row"><div><span>🚚</span><p><b>Giao hàng toàn quốc</b><small>Đóng gói an toàn, nhanh chóng</small></p></div><div><span>🛡️</span><p><b>Hàng chính hãng</b><small>Nguồn gốc rõ ràng</small></p></div><div><span>🎧</span><p><b>Hỗ trợ tận tâm</b><small>Tư vấn chọn máy phù hợp</small></p></div><div><span>↻</span><p><b>Bảo hành uy tín</b><small>Hỗ trợ theo chính sách hãng</small></p></div></section>
+    <section class="intro-copy"><h2>Máy in chính hãng tại Thành Nhân TNC</h2><p>Lựa chọn máy in phù hợp giúp tối ưu chi phí và hiệu quả công việc. Danh mục gồm các dòng máy in laser đen trắng, máy in phun màu và máy in đa chức năng đến từ Canon, HP, Brother, Epson và Pantum. Bạn có thể lọc sản phẩm theo thương hiệu, mức giá, kết nối Wi-Fi, tính năng in hai mặt và nhu cầu sử dụng.</p></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand-logo footer-logo" href="./"><span class="logo-mark">TNC</span><span class="logo-caption">TECHNOLOGY<br><b>STORE</b></span></a><p>Thiết bị công nghệ cho công việc và cuộc sống.</p></div><div><h4>Hỗ trợ khách hàng</h4><a href="#support">Hướng dẫn mua hàng</a><a href="#support">Chính sách giao hàng</a><a href="#support">Chính sách bảo hành</a></div><div><h4>Danh mục</h4><a href="#catalog">Máy in</a><a href="#catalog">Máy scan</a><a href="#catalog">Mực in</a></div><div><h4>Liên hệ</h4><p>Hotline: 028 3925 0259</p><p>174–180 Bùi Thị Xuân, TP.HCM</p></div></div><div class="copyright">© 2026 TNC Printer Store Demo · Giao diện mô phỏng phục vụ mục đích học tập.</div></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
